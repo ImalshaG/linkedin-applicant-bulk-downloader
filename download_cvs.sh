@@ -2,8 +2,8 @@
 
 # User input
 cv_count=10
-LI_AT_COOKIE="<cookie>"
-job_id="<job-id>"
+LI_AT_COOKIE="li_apfcdc"
+job_id="4283446358"
 DEBUG=false
 
 # Global constants
